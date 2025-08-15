@@ -1,0 +1,64 @@
+/* Importación de fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Estilo general */
+body {
+    margin: 20px;
+    background-color: #f8f9fa;
+}
+/*Botones*/
+.button{
+    color: #5b3e2b;
+}
+.button:hover {
+    font-weight: bolder;
+}
+
+/*Titulos tarjetas*/
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #5b3e2b;
+}
+/* Encabezados */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #5b3e2b;
+    margin-top: 10px;
+}
+
+h2,h5, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: #5b3e2b;
+}
+
+/* Párrafos */
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+}
+
+/* Footer */
+footer {
+    background-color: #f8f9fa;
+    color: #5b3e2b;
+}
+
+/* Encabezado */
+.encabezado {
+    margin-top: 10px;
+}
+
+/*InfoContacto*/
+.infoContacto {
+    background-color: #b2824b18;
+    padding: 20px 0;
+}
+
+.container.mt-4 .card {
+    background-color: #b2824b18; /* Gris claro */
+    /* border: none; Opcional: quitar borde */
+}
